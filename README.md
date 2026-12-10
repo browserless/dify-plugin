@@ -17,7 +17,7 @@ Headless browser automation for AI agents, powered by [Browserless](https://brow
 - **Audit performance** with Lighthouse
 - **Drive a stateful agent** (goto, click, type, snapshot, etc.) — full ReAct browser loop
 
-File downloads go through `browserless_agent`: have it trigger the download, and it returns a single-use download link (valid for 15 minutes) instead of the file contents.
+File downloads go through `browserless_agent`: have it trigger the download, and it returns a single-use download link instead of the file contents. Fetch the link with your Browserless API token as a `Bearer` token in the `Authorization` header within 15 minutes.
 
 ## Setup
 
