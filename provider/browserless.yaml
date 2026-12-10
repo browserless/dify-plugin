@@ -39,7 +39,6 @@ tools:
   - tools/browserless_crawl.yaml
   - tools/browserless_export.yaml
   - tools/browserless_function.yaml
-  - tools/browserless_download.yaml
   - tools/browserless_performance.yaml
   - tools/browserless_agent.yaml
 extra:

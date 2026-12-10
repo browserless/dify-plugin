@@ -14,9 +14,10 @@ Headless browser automation for AI agents, powered by [Browserless](https://brow
 - **Crawl** a site and scrape every page
 - **Export** a URL in its native content type
 - **Run custom Puppeteer code** server-side and get the result back
-- **Download files** triggered by Puppeteer code
 - **Audit performance** with Lighthouse
 - **Drive a stateful agent** (goto, click, type, snapshot, etc.) — full ReAct browser loop
+
+File downloads go through `browserless_agent`: have it trigger the download, and it returns a single-use download link (valid for 15 minutes) instead of the file contents.
 
 ## Setup
 
@@ -34,7 +35,6 @@ Headless browser automation for AI agents, powered by [Browserless](https://brow
 | `browserless_crawl` | Crawl + scrape a site up to a depth |
 | `browserless_export` | Fetch a URL in its native content type (HTML, PDF, image…) |
 | `browserless_function` | Run arbitrary Puppeteer JS, return a typed payload |
-| `browserless_download` | Run Puppeteer JS, return a file Chrome downloads |
 | `browserless_performance` | Run a Lighthouse audit |
 | `browserless_agent` | Persistent multi-turn agent session (goto, click, type, snapshot, …) |
 
