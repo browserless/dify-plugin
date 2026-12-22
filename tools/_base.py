@@ -5,7 +5,7 @@ from typing import Any
 import httpx
 from dify_plugin.entities.tool import ToolInvokeMessage
 
-MCP_ENDPOINT = "https://mcp.browserless.io/mcp"
+MCP_ENDPOINT = "https://mcp.browserless.io/mcp?mcpSource=dify-plugin"
 
 
 class BrowserlessMCPMixin:

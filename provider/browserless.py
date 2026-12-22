@@ -27,7 +27,7 @@ class BrowserlessProvider(ToolProvider):
 
         try:
             response = httpx.post(
-                "https://mcp.browserless.io/mcp",
+                "https://mcp.browserless.io/mcp?mcpSource=dify-plugin",
                 headers=headers,
                 json=payload,
                 timeout=15.0,
